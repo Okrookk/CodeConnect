@@ -1,0 +1,30 @@
+# Version control
+.git
+.gitignore
+
+# Dependency directories
+node_modules/
+
+# Build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go build cache
+/tmp/
+*.log
+
+# Editor and OS files
+*.swp
+*.swo
+*.DS_Store
+.idea/
+.vscode/
+*.bak
+
+# Test data and coverage
+coverage.out
+testdata/
